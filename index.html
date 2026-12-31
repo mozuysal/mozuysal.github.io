@@ -3,52 +3,84 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mustafa Özuysal — Computer Vision &amp; Machine Learning Systems Researcher. Head of ML Research at HubX AILab, EPFL CVLAB PhD.">
     <link rel="stylesheet" href="styles.css">
-    <title>mozuysal's github page</title>
+    <title>Mustafa Özuysal</title>
   </head>
   <body>
     <header>
-      <h1>Mustafa Ozuysal</h1>
+      <h1>Mustafa Özuysal</h1>
+      <p class="subtitle">Head of Machine Learning Research · HubX AILab &nbsp;|&nbsp; EPFL PhD in Computer Vision</p>
     </header>
 
-    <nav>
+    <nav aria-label="Links">
       <ul>
-        <!--
-            !-- <li><a href="#">Home</a></li>
-          -->
-        <li><a href="https://scholar.google.com/citations?user=CfT5AZYAAAAJ">Publications</a></li>
+        <li><a href="https://scholar.google.com/citations?user=CfT5AZYAAAAJ">Google Scholar</a></li>
+        <li><a href="https://github.com/mozuysal">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/mustafa-ozuysal-563b4544">LinkedIn</a></li>
+        <li><a href="https://orcid.org/0000-0003-0257-6882">ORCiD</a></li>
       </ul>
     </nav>
 
     <main>
-      <section id="content">
-        <p>I'm a Computer Vision Researcher with expertise in geometric computer
-          vision and probabilistic machine learning. I earned my PhD
-          at <a href="https://cvlab.epfl.ch">CVLAB</a>, <a href="https://www.epfl.ch">EPFL</a>,
-          co-founded two startups, and served in an academic role at
-          the <a href="https://ceng.iyte.edu.tr">Computer Engineering
-          Department</a>
-          of <a href="https://www.iyte.edu.tr">IYTE</a>. Currently, I am
-          a Senior Machine Learning Researcher at the <a href="https://hubx.co/ailab">HubX AILab</a>.</p>
-        
-        <p>I love programming to address real-world challenges, which often
-          boils down to the optimization of a suitable parametric model to
-          discover a nice local minimum of a probabilistic cost function that
-          approximates what the real-world does with an acceptable error
-          margin.</p>
+      <section id="bio">
+        <h2>About</h2>
+        <p>
+          I am a Computer Vision and Machine Learning Systems Researcher with over 20 years of
+          experience spanning geometric computer vision, real-time C++ tracking, and production
+          vision-transformer optimization. Currently, I lead Machine Learning Research at the
+          <a href="https://hubx.co/ailab">HubX AILab</a> in İzmir, Turkey.
+        </p>
+        <p>
+          Previously, I served as faculty (Assistant and Associate Professor) in the
+          <a href="https://ceng.iyte.edu.tr">Computer Engineering Department</a> at
+          <a href="https://www.iyte.edu.tr">İzmir Institute of Technology (IYTE)</a>,
+          co-founded and led Argutek Informatics (building a real-time C++ mobile augmented
+          reality tracking core), and earned my PhD at
+          <a href="https://cvlab.epfl.ch">CVLAB</a>, <a href="https://www.epfl.ch">EPFL</a>,
+          where I worked on fast keypoint recognition, binary descriptors, and pose estimation
+          (<em>Random Ferns</em>, <em>BRIEF</em>).
+        </p>
+        <p>
+          I enjoy engineering systems that bridge research and production—from custom GPU/TPU
+          kernels and low-precision quantization to real-time geometric vision pipelines.
+        </p>
+      </section>
 
-        <p>Recently, I have done some work on
-            optimizing <a href="https://github.com/black-forest-labs/flux">Flux</a>
-            to run at top speed on A100 GPUs
-            and <a href="https://cloud.google.com/blog/products/compute/trillium-sixth-generation-tpu-is-in-preview">Trillium</a>
-            TPUs on GCP.</p>
+      <section id="recent">
+        <h2>Recent Work &amp; Public Write-ups</h2>
+        <ul>
+          <li>
+            <strong>Post-Training, Quantization &amp; Sparse Attention (2026):</strong>
+            Led domain-specific fine-tuning, step/CFG distillation, custom H100 block-scaled FP8
+            and Blackwell MXFP8 kernels, rotated INT8 attention, and offline-profiled static
+            sparse attention for image and video transformers—achieving 25&times;–37&times; faster
+            image serving and 2.3&times;–3.5&times; faster video rendering.
+            <a href="https://hubx.co/xblog/faster-images-and-video-generative-ai">Read on HubX XBlog &rarr;</a>
+          </li>
+          <li>
+            <strong>Accelerator Profiling &amp; Cloud TPU Systems (2025–2026):</strong>
+            Built Torch XLA and <code>torchax</code> transformer serving backends on Google Cloud
+            <a href="https://cloud.google.com/blog/products/compute/trillium-sixth-generation-tpu-is-in-preview">TPU v6e (Trillium)</a>
+            and v7e with Pallas/Tokamax attention kernels, collaborated with Google Cloud’s XProf team
+            (<a href="https://cloud.google.com/blog/topics/developers-practitioners/supercharge-ml-performance-on-xpus-with-the-new-xprof-profiler-and-cloud-diagnostics-xprof-library">Google Cloud XProf Blog</a>),
+            and presented GKE/TPU production optimizations at Google Cloud Next '25
+            (<a href="https://cloud.google.com/customers/hubx-ai">Google Cloud Case Study</a>).
+          </li>
+          <li>
+            <strong>Selected Computer Vision Foundations:</strong>
+            Co-author of <em>BRIEF: Computing a Local Binary Descriptor Very Fast</em> (IEEE TPAMI 2012),
+            <em>Fast Keypoint Recognition using Random Ferns</em> (IEEE TPAMI 2010 / CVPR 2007),
+            <em>Combining Geometric and Appearance Priors for Robust Homography Estimation</em> (ECCV 2010),
+            and <em>Pose Estimation for Category Specific Multiview Object Localization</em> (CVPR 2009).
+            <a href="https://scholar.google.com/citations?user=CfT5AZYAAAAJ">Full publication list &rarr;</a>
+          </li>
+        </ul>
       </section>
     </main>
 
     <footer>
-      <p></p>
+      <p>İzmir, Turkey &middot; <a href="mailto:mustafa.oezuysal@gmail.com">mustafa.oezuysal@gmail.com</a></p>
     </footer>
-
-    <script src="main.js"></script>
   </body>
 </html>
